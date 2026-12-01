@@ -4,13 +4,13 @@
 
 Bit Lab is a small web app for number-system and data-unit questions. It has five tools:
 
-| # | Tool | What it does | Course questions |
-|---|------|--------------|------------------|
-| 01 | **Base converter** | Type a value in decimal, binary, hex or ASCII and see it in all the others. Tap a bit to flip it. Shows the place-value sum and the divide-by-2 working. | Q 1.6 – 1.10 |
-| 02 | **Missing-bit solver** | Enter a pattern like `1010YYY0` (letters or `?` = unknown bits), optionally with a target value, and see every combination and which one fits. | Q 2.1 – 2.4 |
-| 03 | **ASCII lookup** | Decimal codes for a–z, A–Z and 0–9. Pick one to see its binary and hex, then open it in the converter. | Q 3.1 – 3.2 |
-| 04 | **Storage units** | Convert between bits, bytes, KB, MB, GB and TB using ×1024 (binary) or ×1000 (SI). | Q 1.1 – 1.5 |
-| 05 | **Download calculator** | Solve for download time, file size or connection speed from the other two (MB × 8 = Mb). | Q 4.1 – 4.5 |
+| # | Tool | What it does |
+|---|------|--------------|
+| 01 | **Base converter** | Type a value in decimal, binary, hex or ASCII and see it in all the others. Tap a bit to flip it. Shows the place-value sum and the divide-by-2 working. |
+| 02 | **Missing-bit solver** | Enter a pattern like `1010YYY0` (letters or `?` = unknown bits), optionally with a target value, and see every combination and which one fits. |
+| 03 | **ASCII lookup** | Decimal codes for a–z, A–Z and 0–9. Pick one to see its binary and hex, then open it in the converter. |
+| 04 | **Storage units** | Convert between bits, bytes, KB, MB, GB and TB using ×1024 (binary) or ×1000 (SI). |
+| 05 | **Download calculator** | Solve for download time, file size or connection speed from the other two (MB × 8 = Mb). |
 
 It works on desktop and phones. Below 760px wide the layout switches to a single column with a swipeable tool bar pinned to the top.
 
@@ -113,7 +113,7 @@ Every push to `main` runs [`.github/workflows/deploy.yml`](.github/workflows/dep
 
 The first version was a prototype made in Claude Design and published as a single self-unpacking HTML file. That file is kept, unchanged, at [`archive/claude-design-bundle.html`](archive/claude-design-bundle.html) for reference. It isn't deployed or used by the build. This codebase is a straight rewrite of it into React and plain CSS, with the same behaviour, text and look, plus the phone layout.
 
-One small thing in the prototype was never shown on screen: preset buttons for the download questions (4.1 `5 MB @ 10 Mbps`, 4.3 `100 MB @ 25 Mbps`, 4.4 `10 Mbps × 16 s`, 4.5 `8 Mbps × 40 s`). These would be easy to add to the Download calculator if you want them, using the same pattern as the Missing-bit solver presets.
+One small thing in the prototype was never shown on screen: preset buttons for example download problems (`5 MB @ 10 Mbps`, `100 MB @ 25 Mbps`, `10 Mbps × 16 s`, `8 Mbps × 40 s`). These would be easy to add to the Download calculator if you want them, using the same pattern as the Missing-bit solver presets.
 
 ## Credits
 
